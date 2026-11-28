@@ -1,5 +1,7 @@
 # wec7-for-3ds
 
+<img width="25%" alt="WEC7 is running on new Nintendo 3DS XL" src="https://github.com/user-attachments/assets/e3e2dfa5-2e75-4091-8399-dbc2a90b1430" />
+
 > [!NOTE]
 > This project is using LLMs.
 
