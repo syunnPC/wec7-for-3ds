@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{901F95BB-0EF7-4A93-94B5-A8655FA8CA96}") = "WinCE7ForCtr", "WinCE7ForCtr\WinCE7ForCtr.pbxml", "{2D95366F-41FA-46A7-A03C-899737C8F839}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		NEC NE1-TB  ARMv6 Release|Platform Builder (_TGTCPU) = NEC NE1-TB  ARMv6 Release|Platform Builder (_TGTCPU)
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D95366F-41FA-46A7-A03C-899737C8F839}.NEC NE1-TB  ARMv6 Release|Platform Builder (_TGTCPU).ActiveCfg = NEC NE1-TB  ARMv6 Release|Platform Builder (_TGTCPU)
+		{2D95366F-41FA-46A7-A03C-899737C8F839}.NEC NE1-TB  ARMv6 Release|Platform Builder (_TGTCPU).Build.0 = NEC NE1-TB  ARMv6 Release|Platform Builder (_TGTCPU)
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

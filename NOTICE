@@ -1,0 +1,20 @@
+wec7-for-3ds
+Copyright (c) 2026 syunnPC
+
+Original sources, build tools, and project configuration are covered by
+the wec7-for-3ds Source License in LICENSE. The editable bitmap font,
+fonts/ConsoleFont.bin, is licensed separately under the MIT License in
+Licenses/MIT-font.txt. The same MIT terms apply to its glyph data when
+converted into an array or embedded in a program.
+
+Building the operating system requires a separately licensed installation
+of Microsoft Windows Embedded Compact 7, Platform Builder, and Visual
+Studio 2008. The build uses the local NE1TB BSP and Microsoft headers,
+libraries, and tools. Obtain these components from your own installation.
+The software and any runtime image containing it remain subject to the
+applicable Microsoft and third-party terms. See section 3(b) of the
+Windows Embedded Compact 7 agreement for Distributable Code and
+derivatives, including applicable drivers and board support packages.
+
+The independently distributed ctrboot loader and ctr-uefi firmware are
+used to boot the resulting image. Their licenses accompany those projects.

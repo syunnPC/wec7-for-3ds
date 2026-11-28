@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 syunnPC
+# SPDX-License-Identifier: LicenseRef-WEC7-for-3DS
+
+/build/
+*.iso
+*.tar.gz
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.map
+*.log
+*.bin
+!/fonts/ConsoleFont.bin
+ConsoleFontData.h
+*.suo
+*.user
+*.local.*
+__pycache__/

@@ -1,0 +1,7 @@
+; SPDX-FileCopyrightText: 2026 syunnPC
+; SPDX-License-Identifier: LicenseRef-WEC7-for-3DS
+
+LIBRARY CtrPointer
+EXPORTS
+    Init=PTR_Init
+    Deinit=PTR_Deinit

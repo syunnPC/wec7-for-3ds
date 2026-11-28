@@ -1,0 +1,8 @@
+; SPDX-FileCopyrightText: 2026 syunnPC
+; SPDX-License-Identifier: LicenseRef-WEC7-for-3DS
+
+LIBRARY CtrDisplay
+EXPORTS
+    DisplayInit
+    DrvEnableDriver
+    DrvGetMasks

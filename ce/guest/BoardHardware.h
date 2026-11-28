@@ -1,0 +1,13 @@
+// SPDX-FileCopyrightText: 2026 syunnPC
+// SPDX-License-Identifier: LicenseRef-WEC7-for-3DS
+
+#ifndef CTR_BOARD_HARDWARE_H
+#define CTR_BOARD_HARDWARE_H
+
+#define CTR_ARM11_GIC_CPU_PHYSICAL     0x17E00100UL
+#define CTR_ARM11_GIC_DIST_PHYSICAL    0x17E01000UL
+#define CTR_ARM11_TIMER_PHYSICAL       0x17E00600UL
+#define CTR_ARM11_TIMER_HZ             134055928UL
+#define CTR_ARM11_TIMER_INTERRUPT      29UL
+
+#endif

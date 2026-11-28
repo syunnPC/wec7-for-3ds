@@ -1,0 +1,46 @@
+wec7-for-3ds Source License, version 1.0
+SPDX identifier: LicenseRef-WEC7-for-3DS
+Copyright (c) 2026 syunnPC
+
+1. Permission
+
+For the original material covered by this license, each copyright holder
+permits you, without charge, to use, reproduce, modify, and distribute
+the material and your modifications, in source or object form, subject
+to the following conditions. You may choose your own terms for your
+independent additions. There is no requirement to disclose source code
+or to license your additions on the same terms.
+
+2. Notices and third-party rights
+
+Preserve the applicable copyright notices, this license and the project
+NOTICE in copies or substantial portions that you distribute. You may
+place these notices in the accompanying materials for an object-code
+distribution. Identify modifications you distribute as your own changes.
+
+This grant covers only rights the copyright holders can grant in their
+own material. It grants no rights in Microsoft or other third-party
+software, samples, tools, libraries, runtime images, or trademarks.
+Obtain any necessary rights separately under the applicable terms.
+
+3. Windows Embedded Compact components
+
+For any code that qualifies as Distributable Code or a derivative under
+the Microsoft Windows Embedded Compact 7 license applicable to you,
+exercise the permissions above only to the extent permitted by that
+license, and only for use on a Windows Embedded Compact based device.
+Before distributing such code, require your distributors and external
+end users to agree to terms protecting it at least as much as that
+Microsoft agreement. Preserve its notices and observe its conditions
+on derivatives, products, further distribution, excluded licenses,
+end-user support, and indemnification. No grant in this license waives
+any obligation you owe Microsoft or authorizes a recipient to use the
+Microsoft tools or distribute a runtime image.
+
+4. Warranty and liability
+
+The material is provided as is, without warranty of any kind, express
+or implied, including merchantability, fitness for a particular purpose,
+and noninfringement. To the extent permitted by applicable law, the
+copyright holders are not liable for any claim, damages, or other
+liability arising from or in connection with the material or its use.
